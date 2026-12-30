@@ -2,5 +2,5 @@
   "name": "VYOM — Jarvis AI Assistant by Kushal",
   "description": "VYOM by Kushal is a free, open-source Jarvis AI assistant and personal AI agent for Android and PC. Control your PC from mobile with voice commands and one shared self-hosted AI brain.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
