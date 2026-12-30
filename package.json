@@ -1,5 +1,5 @@
 {
-  "name": "vyom",
+  "name": "vyomweb",
   "private": true,
   "scripts": {
     "fonts": "node scripts/fetch-fonts.mjs",
